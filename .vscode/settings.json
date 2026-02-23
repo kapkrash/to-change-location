@@ -1,0 +1,17 @@
+{
+  // Path to your Godot 4 editor binary
+  "godot_tools.editor_path": "/home/travis/Apps/godot/godot4",
+
+  // GDScript language server port (matches Godot's default)
+  "godot_tools.gdscript_lsp_server_port": 6005,
+
+  // Treat .gd files as GDScript
+  "files.associations": {
+    "*.gd": "gdscript"
+  },
+
+  // Basic editor preferences
+  "editor.formatOnSave": false,
+  "editor.insertSpaces": true,
+  "editor.tabSize": 4
+}
